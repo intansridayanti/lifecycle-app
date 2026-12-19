@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #edf2f6;
+  color: #24424b;
+}
+
+.page-container {
+  width: min(650px, calc(100% - 28px));
+  margin: 8px auto 32px;
+}
+
+.notification {
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  border: 1px solid #b8d9c2;
+  border-radius: 4px;
+  background: #effaf1;
+  color: #326342;
+  font-size: 13px;
+  text-align: center;
+}
+
+.forms-section,
+.dashboard-card,
+.monitor-card {
+  padding: 18px;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 1px 4px rgba(48, 77, 91, .1);
+}
+
+.section-title { margin-bottom: 12px; }
+.section-title h2 { margin: 0 0 4px; font-size: 18px; }
+.section-title p, .monitor-description { margin: 0; color: #60737c; font-size: 12px; }
+.section-label { margin: 0 0 5px; color: #196873; font-size: 11px; font-weight: bold; }
+
+.form-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.form-controls button,
+.form-card button {
+  border: 0;
+  border-radius: 4px;
+  background: #196873;
+  color: white;
+  cursor: pointer;
+}
+
+.form-controls button { padding: 7px 9px; font-size: 11px; }
+.form-controls button:hover, .form-card button:hover { background: #12545d; }
+
+.content-card {
+  margin-top: 14px;
+  padding: 18px;
+  border: 1px solid #dde5e9;
+  border-radius: 6px;
+  background: white;
+}
+
+.form-card h2 { margin: 0 0 5px; color: #196873; font-size: 18px; }
+.form-card > p { margin: 0 0 14px; color: #60737c; font-size: 12px; }
+.eyebrow { margin: 0 0 4px; color: #196873; font-size: 10px; font-weight: bold; }
+.form-card form { display: flex; flex-direction: column; gap: 6px; }
+.form-card label { margin-top: 4px; color: #2d4148; font-size: 12px; font-weight: bold; }
+.form-card input, .form-card select, .form-card textarea { width: 100%; padding: 8px 9px; border: 1px solid #cbd7dc; border-radius: 3px; background: white; color: #25383f; font: inherit; font-size: 12px; }
+.form-card textarea { min-height: 74px; resize: vertical; }
+.form-actions { display: flex; gap: 8px; margin-top: 9px; }
+.form-card button { padding: 8px 13px; font-size: 12px; }
+.form-card .reset-button { background: #7b8790; }
+.form-card .reset-button:hover { background: #626d74; }
+
+.submitted-info { margin-top: 14px; padding: 13px; border-left: 3px solid #196873; border-radius: 3px; background: #edf5ff; }
+.submitted-info h3 { margin: 0 0 8px; color: #196873; font-size: 15px; }
+.submitted-info p { margin: 6px 0; color: #31566b; font-size: 12px; }
+
+.dashboard-card, .monitor-card { margin-top: 18px; }
+.dashboard-card h2, .monitor-card h2 { margin: 0 0 12px; color: #196873; font-size: 19px; }
+.summary { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 12px; border-radius: 4px; background: #edf5ff; }
+.summary strong { color: #196873; font-size: 26px; }.summary span { color: #506974; font-size: 12px; }
+.dashboard-card h3 { margin: 0 0 8px; color: #31545d; font-size: 14px; }
+.empty-text { color: #6e7e85; font-size: 12px; }
+.history-list { display: grid; gap: 7px; }.history-item { padding: 10px; border: 1px solid #e0e8eb; border-radius: 4px; }.history-item strong { color: #196873; font-size: 12px; }.history-item p { margin: 3px 0; color: #536871; font-size: 11px; }.history-item small { color: #849399; font-size: 10px; }
+.monitor-description { margin-bottom: 12px; }.log-list { display: grid; gap: 0; }.log-item { display: flex; gap: 14px; padding: 8px 0; border-bottom: 1px solid #d7e1e5; font-size: 11px; }.log-item time { flex: 0 0 64px; color: #6d8088; }.log-item span { color: #31545d; }
+
+@media (max-width: 480px) {
+  .page-container { width: calc(100% - 20px); margin-top: 14px; }
+  .forms-section, .dashboard-card, .monitor-card { padding: 14px; }
+}
+
+@media (max-width: 650px) {
+  .page-container {
+    width: calc(100% - 24px);
+    margin-top: 6px;
+  }
+
+  .forms-section,
+  .dashboard-card,
+  .monitor-card {
+    padding: 15px;
+  }
+
+  .form-controls button {
+    flex: 1 1 calc(50% - 6px);
+    min-width: 130px;
+  }
+
+  .form-actions {
+    flex-wrap: wrap;
+  }
+
+  .form-actions button {
+    flex: 1 1 140px;
+  }
+
+  .summary {
+    align-items: flex-start;
+  }
+
+  .log-item {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 380px) {
+  .page-container {
+    width: calc(100% - 16px);
+    margin-top: 4px;
+  }
+
+  .forms-section,
+  .dashboard-card,
+  .monitor-card,
+  .content-card {
+    padding: 12px;
+  }
+
+  .form-controls button {
+    flex-basis: 100%;
+  }
+
+  .log-item {
+    display: block;
+  }
+
+  .log-item time {
+    display: block;
+    margin-bottom: 3px;
+  }
+}
